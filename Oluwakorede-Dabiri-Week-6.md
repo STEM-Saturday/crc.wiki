@@ -1,0 +1,1 @@
+Attempted to hook up an Arduino to a LCD screen but encountered an error during the process and could not upload it.
